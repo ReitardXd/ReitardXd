@@ -31,6 +31,6 @@
 
 *"Whoever will be free must make himself free. Freedom is no fairy gift to fall into a man's lap. What is freedom? To have the will to be responsible for one's self."*
 
-`falkensmaze101@gmail.com`
+`pranav.k.roy161@gmail.com`
 
 </div>
